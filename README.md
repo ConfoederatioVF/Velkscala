@@ -34,6 +34,8 @@ Using an anchoring methodology with cropland, pasture, and urban population, eac
 
 **Stadestér**, which includes individual city databases, has also been included in this dataset release; unlike raster datasets, it is primarily in `.json` form to model discrete city information. Since rasters are encoded as GeoPNG, `app.R` contains an R Shiny app able to decode GeoPNGs.
 
+[**Hollinger**](https://github.com/ConfoederatioVF/Hollinger/) is also included in this dataset release, and contains non-ALCC and land use estimates. Generally, natural changes in geomorphology or biome are labelled in the `landcover` directory.
+
 ---
 
 This is the testing and validation repository for **Velkscala**, a geospatial database on population and demographics from 10000BC to 2025AD. Figures and methods reports are prepared here, sorted by version. For the actual data pipelines involved in generating Velkscala data, please check [Collation](https://github.com/ConfoederatioVF/Collation).
