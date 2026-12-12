@@ -198,7 +198,7 @@ Because historical names are already encoded in `city_metadata.json` via nearest
 **Land Use.**
  
 <div align = "center">
-  <img src = "https://i.postimg.cc/VkhQL7Cp/17-velkscala.png" width = "50%"><br><br>
+  <img width = 50%" src="https://github.com/user-attachments/assets/544d1aa2-e56f-48c4-85c6-1217ad6e7ab3"/><br><br>
   Figure 2. Land-use reconstructions for Velkscala vs. LUH2.
 </div>
 <br>
