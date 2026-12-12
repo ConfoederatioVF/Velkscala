@@ -1,9 +1,9 @@
 # Velkscala
 
 <div align = "center">
-<img src = "https://i.postimg.cc/3ND2B1zL/crd-coat-of-arms-logo.png" height = "64">
+<img src = "https://cdn.confoederatio.org/logos/crd_coat_of_arms_logo.png" height = "64">
 <br><br>
-  <img width="100%" src="https://github.com/user-attachments/assets/efb779a1-7d94-4da2-9416-ac92b4007a83"/>
+  <img src = "https://cdn.confoederatio.org/velkscala/83.velkscala.jpg" width = "100%">
 <br><br>
 <div align = "center">
   Figure 1. Estimated aggregate populations for males aged 15-30yo in 1400AD, with corresponding population pyramids.
@@ -198,7 +198,7 @@ Because historical names are already encoded in `city_metadata.json` via nearest
 **Land Use.**
  
 <div align = "center">
-  <img width = 50%" src="https://github.com/user-attachments/assets/544d1aa2-e56f-48c4-85c6-1217ad6e7ab3"/><br><br>
+  <img src = "https://cdn.confoederatio.org/velkscala/17.velkscala.png" width = 50%"><br><br>
   Figure 2. Land-use reconstructions for Velkscala vs. LUH2.
 </div>
 <br>
