@@ -3,7 +3,7 @@
 <div align = "center">
 <img src = "https://i.postimg.cc/3ND2B1zL/crd-coat-of-arms-logo.png" height = "64">
 <br><br>
-<img src = "https://i.postimg.cc/jKCkw0M7/83-velkscala.jpg" width = "100%">
+  <img width="100%" src="https://github.com/user-attachments/assets/efb779a1-7d94-4da2-9416-ac92b4007a83"/>
 <br><br>
 <div align = "center">
   Figure 1. Estimated aggregate populations for males aged 15-30yo in 1400AD, with corresponding population pyramids.
