@@ -422,7 +422,7 @@ Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 <details open>
 <summary><h3>Rangeland (km^2/cell)</h3></summary>
 
-Defined as grazing land with an aridity index <0,5; defined as grazing land with an aridity index <0,5; assumed to be less or not managed. (Not converted in climate models).
+Defined as grazing land with an aridity index <0,5; assumed to be less or not managed. (Not converted in climate models).
 
 Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
