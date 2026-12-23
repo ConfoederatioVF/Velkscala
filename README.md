@@ -117,7 +117,7 @@ Due to the number of settlements, only discrete locations with more than 5k inha
 
 ### City Metadata.
 
-Rich metadata can also be included for individual cities. Note that the use of `<state_id>` implies the `.state_id` field from [Atlas 0.6b Detailed](https://datavault.confoederatio.org/s/rPntqXwCxzXg4Bk). City metadata is contained in `city_metadata.json` starting from Stadestér 1.1 forwards.
+Rich metadata can also be included for individual cities. Note that the use of `<state_id>` implies the `.state_id` field from [Atlas 1.0](https://datavault.confoederatio.org/s/rPntqXwCxzXg4Bk). City metadata is contained in `city_metadata.json` starting from Stadestér 1.1 forwards.
 
 Metadata is meant to function as an injected layer, with Stadestér Objects being mapped onto `city_metadata.json` spatially, i.e. via nearest distance. It is formatted as an Object\[\] in JSON terms.
 
@@ -128,7 +128,7 @@ Metadata is meant to function as an injected layer, with Stadestér Objects bein
     - `.date`: string - Formatted as `yyyy.mm.dd`, negative years represent BC.
     - `.name`: string - The historical name of the city at this date.
 - `.capital`: Object
-  - `<yyyy.mm.dd>`: number|null - Where the value is the same as `<state_id>` from Atlas 0.6b Detailed. If the value is null, the city stops being a capital at that date.
+  - `<yyyy.mm.dd>`: number|null - Where the value is the same as `<state_id>` from Atlas 1.0. If the value is null, the city stops being a capital at that date.
 
 ### Extended Fields.
 
