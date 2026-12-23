@@ -306,7 +306,7 @@ The anthropogenic land use fraction per gridcell was then summed up for both mod
 
 Defined as rangeland being placed on a potential forest area, and thus being converted; relevant to DVGM and climate models.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -315,7 +315,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Total cropland area, after 1960 identical to FAO's category 'Arable land and permanent crops'.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -324,7 +324,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Total land used for grazing, after 1960 identical to FAO's category 'Permanent meadows and pastures'.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -333,7 +333,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 All crops cultivated under irrigation, with the exception of rice.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -342,7 +342,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 All rice crops cultivated under irrigation.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -351,7 +351,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Defined as grazing land with an aridity index >0,5; assumed to be more intensively managed. (Converted in climate models).
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -360,7 +360,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Defined as grazing land with an aridity index <0,5; defined as grazing land with an aridity index <0,5; assumed to be less or not managed. (Not converted in climate models).
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -369,7 +369,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Cropland reliant upon being rainfed (rather than irrigated), excluding rice cultivation.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -378,7 +378,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Rice cropland reliant upon being rainfed (rather than irrigated).
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -387,7 +387,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Unlike other HYDE variables, this was assessed in 1deg cells. Described as temporary agriculture in which cultivation occurs for a short period and is then fallowed post-exhaustion.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -396,7 +396,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Total actual irrigated area, including both rice and non-rice areas.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -405,7 +405,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Total area reliant upon being rainfed, not including rice areas.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 
@@ -414,7 +414,7 @@ Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
 
 Total rice cultivation including both rainfed and irrigated varieties.
 
-Taken directly from [HYDE](https://landuse.sites.uu.nl/datasets/).
+Taken directly from [Hollinger](https://github.com/ConfoederatioVF/Hollinger/).
 
 </details>
 </details>
