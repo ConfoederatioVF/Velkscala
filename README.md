@@ -319,9 +319,9 @@ Total inhabitants per gridcell, not adjusted for landarea. Fractional inhabitant
 
 - Source code: [Github](https://github.com/ConfoederatioVF/Collation/tree/main/histmap/2.data_cleaning/population_Velkscala) | [Projects](https://projects.confoederatio.org/Confoederatio/Collation/src/branch/main/histmap/2.data_cleaning/population_Velkscala)
 
-Dasymetric allocation model based on a HYDE substrata with manual outlier masking (see the [Stadester repository](https://projects.confoederatio.org/c/Stadester)) for more information on specific outliers and clamps. Outliers were then replaced using a regional/globally scaled ALCC model from [Hurtt et al. (2020)](https://doi.org/10.5194/gmd-13-5425-2020) and [Kaplan and Krumhardt (2010)](https://doi.org/10.1594/PANGAEA.871369).
+Dasymetric allocation model based on a Viscount substrata with manual outlier masking (see the [Stadester](https://projects.confoederatio.org/c/Stadester), and [Viscount](https://github.com/CAD-Preserves/Operation-VISCOUNT/) repositories) for more information on specific outliers and clamps. Viscount differs from HYDE3.5 in being a systematic scrape of every publicly accessible local archaeological register, historical subadministrative enumeration, census, and settlement gazetteer (~100GB total in historical artefacts).
 
-The anthropogenic land use fraction per gridcell was then summed up for both models respectively, and the two were averaged over their common domain. Where the domain was not shared, it fell back to the most recent model with availability for the target year; LUH2 after 850AD, KK10 prior to 850AD.
+Archaeological layers were regression kriged over baseline carrying capacity rasters from [Hollinger](https://github.com/ConfoederatioVF/Hollinger). Settlements were overlaid on top of the raw substrata. Mass-conserving and temporally aware constraints were applied to the bottom-up reconciliation process (ADM3 > ADM2 > ADM1 > ADM0) to yield initial Velkscala rasters.
 
 ---
 
